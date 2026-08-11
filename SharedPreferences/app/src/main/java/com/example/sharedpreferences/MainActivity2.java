@@ -26,11 +26,9 @@ public class MainActivity2 extends AppCompatActivity {
 
         sp = getSharedPreferences("MyData", MODE_PRIVATE);
 
-        txtUser.setText("Username : "
-                + sp.getString("username",""));
+        txtUser.setText("Username : " + sp.getString("username",""));
 
-        txtEmail.setText("Email : "
-                + sp.getString("email",""));
+        txtEmail.setText("Email : " + sp.getString("email",""));
 
         previous.setOnClickListener(new View.OnClickListener() {
             @Override
